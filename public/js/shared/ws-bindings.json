@@ -1,0 +1,9 @@
+[
+  { "event": "open", "action": "onOpen" },
+  { "event": "message", "type": "snapshot", "action": "onSnapshot" },
+  { "event": "message", "type": "appointment:registered", "action": "onStateUpdate" },
+  { "event": "message", "type": "appointment:called", "action": "onAppointmentCalled" },
+  { "event": "message", "type": "appointment:updated", "action": "onStateUpdate" },
+  { "event": "error", "action": "onError" },
+  { "event": "close", "action": "onClose" }
+]
