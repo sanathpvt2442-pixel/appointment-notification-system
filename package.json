@@ -1,0 +1,23 @@
+{
+  "name": "appointment-notification-system",
+  "version": "1.0.0",
+  "description": "Appointment Registration & Notification System using KeshavSoft libraries",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Sanath Kumar",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@keshavsoft/json-to-dom": "^43.1.1",
+    "@keshavsoft/kschema": "^1.18.1",
+    "dom-primitive-bindings": "^1.9.1",
+    "express": "^5.3.0",
+    "json-renderers": "^1.22.2",
+    "ws": "^8.23.2",
+    "ws-primitive-bindings": "github:keshavsoft/ws-primitive-bindings"
+  }
+}
